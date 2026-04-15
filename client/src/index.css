@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    @apply h-full;
+    background-color: #0f1117;
+    color: #e2e8f0;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #3b3f52 #1a1d2e;
+  }
+}
+
+@layer utilities {
+  .option-btn {
+    @apply w-full text-left px-4 py-3 rounded-lg border border-slate-700
+           bg-surface-card hover:bg-surface-hover hover:border-brand
+           transition-all duration-150 text-sm leading-relaxed;
+  }
+
+  .option-btn.selected {
+    @apply border-brand bg-brand/10;
+  }
+
+  .option-btn.correct {
+    @apply border-emerald-500 bg-emerald-500/10 text-emerald-300;
+  }
+
+  .option-btn.wrong {
+    @apply border-red-500 bg-red-500/10 text-red-300;
+  }
+
+  .option-btn.reveal-correct {
+    @apply border-emerald-500 bg-emerald-500/10 text-emerald-300;
+  }
+}
